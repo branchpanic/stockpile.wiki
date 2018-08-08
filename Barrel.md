@@ -20,6 +20,8 @@ When a barrel is full, its display number will turn yellow.
 
 When broken, barrels retain their contents. A barrel can be combined with chests in an anvil to increase its storage space. Each chest adds 29 additional stacks of capacity to a barrel. Up to an entire stack of chests can be applied at once.
 
+If an empty barrel is broken, its item isn't remembered and can be set again once placed.
+
 <p align="center">
     <img src="https://i.imgur.com/16d6822.png" alt="Upgrading a barrel in an anvil" height="300px"/>
 </p>
