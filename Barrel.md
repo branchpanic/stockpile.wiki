@@ -27,3 +27,9 @@ If an empty barrel is broken, its item isn't remembered and can be set again onc
 </p>
 
 A barrel's maximum capacity is currently 16,777,216 stacks, in case you somehow end up needing that.
+
+## Recipe
+
+<p align="center">
+  <img src="https://i.imgur.com/XrfzdNy.png" alt="Wood planks, Iron ingot, Wood planks / Chest, Paper, Chest / Wood planks, Iron ingot, Wood planks"/>
+</p>
