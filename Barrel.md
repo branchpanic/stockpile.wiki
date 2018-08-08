@@ -1,7 +1,19 @@
-The Barrel is a simple mass storage container, inspired by the implementations in RedPower/JABBA/YABBA/Storage Drawers/etc. The lowest tier holds 16 stacks of a single item.
+<p align="center">
+    <img src="https://i.imgur.com/qLtgWyg.png" alt="Barrel Demo" height="400px"/>
+</p>
 
-Unlike the aforementioned mods, Stockpile's barrels have to be "locked" to an item before they can be used. To do this, simply right-click on an empty barrel with an item. This won't insert the item, but will set the barrel to only accept that item.
+The Barrel is a simple mass storage container, inspired by the implementations in RedPower/JABBA/YABBA/Storage Drawers/etc. By default, barrels hold 32 stacks of a single item.
 
-After a barrel's type has been set, items can be inserted by right-clicking on any face. Double right-clicking will result in as many items as possible from your inventory being inserted. Items can be extracted by left-clicking or shift-left-clicking on the front of the barrel, which will extract a single item or a stack, respectively.
+## In the World
 
-A barrel's type can be cleared by emptying it out, breaking it, and re-placing it. When a barrel is broken, its items stay inside.
+When you first place down a barrel, you need to right-click it with an item. This sets the stored item of the barrel. Before an item is set, a barrel won't accept items from hoppers or any other item transfer methods.
+
+Right-clicking a barrel will insert the stack you're holding. Right-clicking again will insert as many stacks as possible from your inventory. Left-clicking the front of a barrel will extract a single item, and shift-left-clicking the front will extract an entire stack.
+
+When a barrel is full, its display number will turn yellow.
+
+## As an Item
+
+When broken, barrels retain their contents. A barrel can be combined with chests in an anvil to increase its storage space. Each chest adds 29 additional stacks of capacity to a barrel. Up to an entire stack of chests can be applied at once.
+
+A barrel's maximum capacity is currently 16,777,216 stacks, in case you somehow end up needing that.
