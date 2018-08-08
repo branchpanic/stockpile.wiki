@@ -10,7 +10,7 @@ A hopper can be used to insert items into a trash can and immediately delete the
 
 Right-clicking a trash can opens its lid. When a trash can is open, items thrown in the top are deleted.
 
-## Crafting
+## Recipe
 
 <p align="center">
   <img src="https://i.imgur.com/txc4ZJA.png" alt="Iron ingot x3 / Stone, Empty, Stone / Stone x3"/>
