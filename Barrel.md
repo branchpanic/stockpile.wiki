@@ -14,7 +14,7 @@ Right-clicking a barrel will insert the stack you're holding. Right-clicking aga
     <img src="https://i.imgur.com/MNCUx2K.png" alt="A full barrel of cobblestone" height="400px"/>
 </p>
 
-When a barrel is full, its display number will turn yellow.
+When a barrel is full, its display number will turn yellow. Barrels provide comparator output corresponding to how full they are.
 
 ## As an Item
 
