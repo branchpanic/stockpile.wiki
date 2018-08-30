@@ -10,6 +10,8 @@ When you first place down a barrel, you need to right-click it with an item. Thi
 
 Right-clicking a barrel will insert the stack you're holding. Right-clicking again will insert as many stacks as possible from your inventory. Left-clicking the front of a barrel will extract a single item, and shift-left-clicking the front will extract an entire stack.
 
+Shift-right-clicking a barrel will toggle its lock state. An unlocked barrel will accept any item when empty, while a locked barrel will only ever accept its current item. Unlocked barrels are marked with an asterisk.
+
 <p align="center">
     <img src="https://i.imgur.com/MNCUx2K.png" alt="A full barrel of cobblestone" height="400px"/>
 </p>
