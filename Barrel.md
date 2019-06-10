@@ -16,18 +16,8 @@ Shift-right-clicking a barrel will toggle its lock state. An unlocked barrel wil
     <img src="https://i.imgur.com/MNCUx2K.png" alt="A full barrel of cobblestone" height="400px"/>
 </p>
 
-When a barrel is full, its display number will turn yellow. As of version 0.2.0, a bar indicating how full the barrel is is displayed behind the number.
-
-Barrels currently don't provide comparator output as they did in previous versions, but will in the next update.
-
-## As an Item
-
-When broken, barrels retain their contents. A barrel can be combined with chests (or any vanilla block with the capacity of a chest, excluding shulker boxes) in an anvil to increase its storage space. Each chest adds 29 additional stacks of capacity to a barrel. Up to an entire stack of chests can be applied at once.
+When a barrel is full, its display number will turn yellow. As of version 0.2.0, a bar indicating how full the barrel is is displayed behind the number. When broken, barrels retain their contents.
 
 If an empty barrel is broken, its item isn't remembered and can be set again once placed.
 
-<p align="center">
-    <img src="https://i.imgur.com/16d6822.png" alt="Upgrading a barrel in an anvil" height="300px"/>
-</p>
-
-A barrel's maximum capacity is currently 16,777,216 stacks, in case you somehow end up needing that.
+Barrels can be upgraded with the various upgrade items Stockpile adds. To apply an upgrade, right-click with it on a barrel.
