@@ -1,17 +1,12 @@
-<p align="center">
-  <img src="https://i.imgur.com/uREP0OL.png", alt="Trash Cans in the world", height="300px"/>
-</p>
+The trash can is a cheap and safe way to dispose of items.
 
-The trash can provides a simple, safe way to destroy items.
+## Interaction
 
-## In the World
+### Blocks
 
-A hopper can be used to insert items into a trash can and immediately delete them.
+Trash cans accept item input on all sides.
 
-Right-clicking a trash can opens its lid. When a trash can is open, items thrown in the top are deleted.
+### Players
 
-## Recipe
-
-<p align="center">
-  <img src="https://i.imgur.com/txc4ZJA.png" alt="Iron ingot x3 / Stone, Empty, Stone / Stone x3"/>
-</p>
+To open a trash can, use it. When a trash can is open, you can throw items
+into it, destroying them.
