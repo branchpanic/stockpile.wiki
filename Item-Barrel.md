@@ -26,7 +26,7 @@ state of the barrel.
 
 ## Upgrading
 
-> See: [Upgrades](./upgrades.md)
+> See: [Upgrades](Upgrades)
 
 Barrels accept up to 6 upgrades.
 
